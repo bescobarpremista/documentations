@@ -12,5 +12,10 @@
   "defaultNoteName": null,
   "interfaceZoom": 1.0,
   "customEditorWidthPx": 805,
-  "ollamaModel": null
+  "sidebarWidthPx": null,
+  "ollamaModel": null,
+  "foldersEnabled": null,
+  "ignoredPatterns": null,
+  "customColorsLight": null,
+  "customColorsDark": null
 }

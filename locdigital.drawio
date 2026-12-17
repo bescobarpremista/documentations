@@ -1,0 +1,97 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="LTznS3lnYxsCd84K9Wr_">
+    <mxGraphModel dx="1885" dy="1840" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="9KrHLMzSmOIsCNNPpH2C-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="FIN FORM" vertex="1">
+          <mxGeometry height="60" width="120" x="-110" y="250" as="geometry" />
+        </mxCell>
+        <mxCell id="9KrHLMzSmOIsCNNPpH2C-2" edge="1" parent="1" source="9KrHLMzSmOIsCNNPpH2C-1" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0;exitDx=0;exitDy=0;edgeStyle=orthogonalEdgeStyle;curved=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="9KrHLMzSmOIsCNNPpH2C-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="490" y="290" as="sourcePoint" />
+            <mxPoint x="280" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9KrHLMzSmOIsCNNPpH2C-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="OCR" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="9KrHLMzSmOIsCNNPpH2C-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="JSON POWENS" vertex="1">
+          <mxGeometry height="60" width="120" x="390" y="90" as="geometry" />
+        </mxCell>
+        <mxCell id="9KrHLMzSmOIsCNNPpH2C-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Analyse directe" vertex="1">
+          <mxGeometry height="60" width="120" x="160" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="9KrHLMzSmOIsCNNPpH2C-7" edge="1" parent="1" source="9KrHLMzSmOIsCNNPpH2C-5" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="9KrHLMzSmOIsCNNPpH2C-4" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="490" y="290" as="sourcePoint" />
+            <mxPoint x="540" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9KrHLMzSmOIsCNNPpH2C-8" edge="1" parent="1" source="9KrHLMzSmOIsCNNPpH2C-5" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.75;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="9KrHLMzSmOIsCNNPpH2C-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="490" y="290" as="sourcePoint" />
+            <mxPoint x="540" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9KrHLMzSmOIsCNNPpH2C-10" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="Résultat instantané" vertex="1">
+          <mxGeometry height="80" width="160" x="390" y="150" as="geometry" />
+        </mxCell>
+        <mxCell id="7JvE2-DEc-Wbwo6AQZ7Q-1" edge="1" parent="1" source="9KrHLMzSmOIsCNNPpH2C-1" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" target="7JvE2-DEc-Wbwo6AQZ7Q-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="-40" y="200" as="sourcePoint" />
+            <mxPoint x="-50" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7JvE2-DEc-Wbwo6AQZ7Q-2" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Données envoyé a Central&lt;/h1&gt;&lt;p&gt;Les données seront envoyé a central center. Il nous faudrait le moyen d&#39;avoir un identifiant unique de cette lead. Pour lier la lead de Gandalf a la lead sur central center car le mail ou le téléphone ne sont pas fiable.&amp;nbsp;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&amp;nbsp;Solution:&lt;/p&gt;&lt;p&gt;On envoie dans un champs en plus un ID unique généré et stocké dans gandalf et plus tard pon peut update la lead avec cet unique ID.&lt;/p&gt;" vertex="1">
+          <mxGeometry height="220" width="360" x="-230" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="7JvE2-DEc-Wbwo6AQZ7Q-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Etape intermediaire&lt;br&gt;feu rouge GANDALF" vertex="1">
+          <mxGeometry height="60" width="120" x="890" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="7JvE2-DEc-Wbwo6AQZ7Q-4" edge="1" parent="1" source="7JvE2-DEc-Wbwo6AQZ7Q-3" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="7JvE2-DEc-Wbwo6AQZ7Q-5" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="950" y="250" as="sourcePoint" />
+            <mxPoint x="1000" y="240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7JvE2-DEc-Wbwo6AQZ7Q-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Mise a jour sur Neorac" vertex="1">
+          <mxGeometry height="60" width="120" x="1080" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="7JvE2-DEc-Wbwo6AQZ7Q-6" edge="1" parent="1" source="9KrHLMzSmOIsCNNPpH2C-3" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="7JvE2-DEc-Wbwo6AQZ7Q-7" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="600" y="400" as="sourcePoint" />
+            <mxPoint x="640" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7JvE2-DEc-Wbwo6AQZ7Q-7" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Prise photo ou upload photo" vertex="1">
+          <mxGeometry height="60" width="120" x="640" y="350" as="geometry" />
+        </mxCell>
+        <mxCell id="7JvE2-DEc-Wbwo6AQZ7Q-8" edge="1" parent="1" source="7JvE2-DEc-Wbwo6AQZ7Q-7" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;entryX=0;entryY=0.75;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="7JvE2-DEc-Wbwo6AQZ7Q-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="820" y="320" as="sourcePoint" />
+            <mxPoint x="870" y="270" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="7JvE2-DEc-Wbwo6AQZ7Q-9" edge="1" parent="1" source="9KrHLMzSmOIsCNNPpH2C-4" style="endArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="7JvE2-DEc-Wbwo6AQZ7Q-3" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="380" y="130" as="sourcePoint" />
+            <mxPoint x="760" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d0bQ1AMJaedDZ5vjejfy-1" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;API OCR document&lt;br&gt;&lt;/span&gt;&lt;span style=&quot;font-size: 12px; font-weight: 400;&quot;&gt;Il nous faut une la doc d&#39;api pour l&#39;OCR.&lt;br&gt;On doit savoir le format du document à envoyer. Comment marche cette api. Les document envoyé sont juste lu et résultat retourné ?&lt;br&gt;Les document sont directement lié à un dossier ?&lt;/span&gt;&lt;/h1&gt;&lt;div&gt;&lt;span style=&quot;font-size: 12px; font-weight: 400;&quot;&gt;&lt;br&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="220" width="360" x="270" y="500" as="geometry" />
+        </mxCell>
+        <mxCell id="d0bQ1AMJaedDZ5vjejfy-2" edge="1" parent="1" source="9KrHLMzSmOIsCNNPpH2C-3" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="d0bQ1AMJaedDZ5vjejfy-1" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="580" y="480" as="sourcePoint" />
+            <mxPoint x="630" y="430" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="d0bQ1AMJaedDZ5vjejfy-3" parent="1" style="text;html=1;whiteSpace=wrap;overflow=hidden;rounded=0;" value="&lt;h1 style=&quot;margin-top: 0px;&quot;&gt;Requis&lt;/h1&gt;&lt;p&gt;Il faut savoir comment on va communiquer la mise à jour du dossier à NéoRac.&lt;/p&gt;&lt;p&gt;La lead ne passe pas par les filtres et va dans une agence spéciale à part pour le traitement digitalisé&lt;/p&gt;&lt;p&gt;On envoie toutes les données de Clever. Filtrage local basé sur des règles interne.&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Le mail de l&#39;espace client est envoyé ?&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;Que se passe-t-il si OCr marche pas et client ne veut&amp;nbsp; pas agrégé ? On valide la lead sur Central pour ciricuit classique ?&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;&lt;p&gt;&lt;br&gt;&lt;/p&gt;" vertex="1">
+          <mxGeometry height="420" width="460" x="1240" y="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
